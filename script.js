@@ -90,11 +90,11 @@ if (loginForm) {
       return;
     }
 
-    if (roleData?.role === "logistics") {
+    if (roleData?.role === "logistic") {
       alert("✅ Login successful! Redirecting to dashboard...");
       window.location.href = "dashboard.html";
     } else {
-      alert("❌ Access denied. Not a logistics user.");
+      alert("❌ Access denied. Not a logistic user.");
     }
   });
 }
